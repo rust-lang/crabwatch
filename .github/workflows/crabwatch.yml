@@ -55,7 +55,7 @@ jobs:
       - name: Run zizmor
         # A missing or empty root .github directory has nothing to audit.
         if: ${{ hashFiles('.github/**') != '' }}
-        uses: zizmorcore/zizmor-action@45d7276c9ca790aabd705e31ca99c6185c3e76dd # v0.8.1
+        uses: zizmorcore/zizmor-action@1b4550e929643b8b26a62303c6bd64814271a4f1 # v0.9.2
         with:
           advanced-security: false
           config: ${{ runner.temp }}/crabwatch-zizmor.yml
@@ -67,4 +67,4 @@ jobs:
           fail-on-no-inputs: false
           persona: pedantic
           # Pinned, so that ci.yml can use the same version.
-          version: 1.32.0
+          version: 1.33.1
