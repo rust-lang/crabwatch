@@ -52,6 +52,11 @@ default:
       disable: false
     unredacted-secrets:
       disable: false
+    unsafe-checkout:
+      # zizmor's docs call it `dangerous-checkout`, but its findings and config use `unsafe-checkout`.
+      # If zizmor renames it to `dangerous-checkout`, rename this key and the rust-lang/team override too,
+      # because zizmor silently ignores unknown rule keys.
+      disable: false
     unsound-condition:
       disable: false
     unsound-contains:
@@ -357,6 +362,9 @@ repositories:
       dangerous-triggers:
         # Existing workflow_run trigger for sync-team dry runs.
         disable: true
+      unsafe-checkout:
+        # TODO
+        ignore: [dry-run.yml]
   rust-lang/this-week-in-rust:
     rules:
       artipacked:
