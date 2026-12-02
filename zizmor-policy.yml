@@ -351,6 +351,8 @@ repositories:
         disable: false
   rust-lang/docs.rs:
     rules:
+      artipacked:
+        disable: false
       dangerous-triggers:
         # Existing pull_request_target triggers for PR labels and post-merge automation.
         disable: true
