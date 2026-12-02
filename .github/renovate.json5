@@ -1,6 +1,11 @@
 {
   $schema: "https://docs.renovatebot.com/renovate-schema.json",
-  extends: ["github>rust-lang/renovate"],
+  extends: [
+    "github>rust-lang/renovate",
+    // Updates `_VERSION` variables annotated with a `# renovate:` comment in
+    // workflows, such as `CRABWATCH_GH_ACTIONS_LOCK_VERSION` in crabwatch.yml.
+    "customManagers:githubActionsVersions",
+  ],
   packageRules: [
     {
       // The zizmor version (`version` input in crabwatch.yml) affects every
@@ -17,6 +22,14 @@
       minimumGroupSize: 2,
       prBodyNotes: [
         "> [!WARNING]\n> This zizmor update affects every `rust-lang` repository that runs Crabwatch. Check whether it adds new audits and update `zizmor-policy.yml` accordingly.",
+      ],
+    },
+    {
+      // The gh-actions-lock version (`CRABWATCH_GH_ACTIONS_LOCK_VERSION` in
+      // crabwatch.yml) affects every repository with an actions lockfile.
+      matchPackageNames: ["github/gh-actions-lock"],
+      prBodyNotes: [
+        "> [!WARNING]\n> This gh-actions-lock update affects every `rust-lang` repository with an actions lockfile. Test it against them before merging. To find them, run `gh search code --owner rust-lang --filename actions.lock workflows`.",
       ],
     },
   ],
