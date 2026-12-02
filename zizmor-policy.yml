@@ -367,6 +367,8 @@ repositories:
         disable: false
       unpinned-images:
         disable: false
+      unpinned-uses:
+        disable: false
   rust-lang/team:
     rules:
       dangerous-triggers:
