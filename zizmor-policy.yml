@@ -361,6 +361,8 @@ repositories:
         disable: false
       stale-action-refs:
         disable: false
+      template-injection:
+        disable: false
   rust-lang/team:
     rules:
       dangerous-triggers:
