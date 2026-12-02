@@ -359,9 +359,6 @@ repositories:
         disable: false
       ref-version-mismatch:
         disable: false
-      self-repository:
-        # TODO
-        disable: true
   rust-lang/team:
     rules:
       dangerous-triggers:
