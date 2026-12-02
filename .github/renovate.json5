@@ -19,5 +19,14 @@
         "> [!WARNING]\n> This zizmor update affects every `rust-lang` repository that runs Crabwatch. Check whether it adds new audits and update `zizmor-policy.yml` accordingly.",
       ],
     },
+    {
+      // gh-actions-lock tags its verify action `verify/vX.Y.Z`. Renovate doesn't
+      // recognize that as a version, and the `extractVersion` of the
+      // `helpers:pinGitHubActionDigestsToSemver` preset filters it out, so it
+      // would never update the action.
+      matchPackageNames: ["github/gh-actions-lock"],
+      extractVersion: "^(?<version>verify/v\\d+\\.\\d+\\.\\d+)$",
+      versioning: "regex:^verify/v(?<major>\\d+)\\.(?<minor>\\d+)\\.(?<patch>\\d+)$",
+    },
   ],
 }

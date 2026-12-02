@@ -89,6 +89,27 @@ jobs:
           advanced-security: false
           version: ${{ steps.zizmor-version.outputs.version }}
 
+  # Fail if actions.lock is out of sync with ci.yml, the `$/` actions it uses or
+  # upstream. zizmor doesn't check that it covers every `uses:`, and GitHub only
+  # enforces it when a job runs: for analyze-org, only in the merge queue.
+  # Update actions.lock with `gh actions-lock .github/workflows/ci.yml`. Always
+  # pass the path: crabwatch.yml runs in other repositories, so it stays
+  # SHA-pinned and out of the lockfile.
+  actions-lock:
+    name: Actions lockfile
+    runs-on: ubuntu-26.04
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Verify actions.lock
+        uses: github/gh-actions-lock@verify/v0.5.1
+        with:
+          args: --verify --fail-on-warning .github/workflows/ci.yml
+
   # Fail if zizmor reports findings in any rust-lang repository that the CLI
   # analyzes, so that the changes don't break the CI of other repositories.
   analyze-org:
@@ -154,7 +175,7 @@ jobs:
   # ALL THE PREVIOUS JOBS NEED TO BE ADDED TO THE `needs` SECTION OF THIS JOB!
   CI:
     name: CI
-    needs: [test, typos, zizmor, analyze-org]
+    needs: [test, typos, zizmor, actions-lock, analyze-org]
     if: ${{ !cancelled() }}
     runs-on: ubuntu-26.04
     steps:
