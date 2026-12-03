@@ -459,6 +459,8 @@ repositories:
         disable: false
       superfluous-actions:
         disable: false
+      template-injection:
+        disable: false
   rust-lang/ar_archive_writer:
     rules:
       artipacked:
