@@ -457,6 +457,8 @@ repositories:
         disable: false
       stale-action-refs:
         disable: false
+      superfluous-actions:
+        disable: false
   rust-lang/ar_archive_writer:
     rules:
       artipacked:
