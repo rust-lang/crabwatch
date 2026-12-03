@@ -447,6 +447,8 @@ repositories:
         disable: true
   rust-lang/rustc_codegen_gcc:
     rules:
+      artipacked:
+        disable: false
       self-repository:
         # TODO
         disable: true
