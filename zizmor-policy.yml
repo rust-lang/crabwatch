@@ -461,6 +461,8 @@ repositories:
         disable: false
       template-injection:
         disable: false
+      undocumented-permissions:
+        disable: false
   rust-lang/ar_archive_writer:
     rules:
       artipacked:
