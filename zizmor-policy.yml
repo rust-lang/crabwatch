@@ -463,6 +463,8 @@ repositories:
         disable: false
       undocumented-permissions:
         disable: false
+      unpinned-images:
+        disable: false
   rust-lang/ar_archive_writer:
     rules:
       artipacked:
