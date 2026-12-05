@@ -160,9 +160,6 @@ repositories:
         disable: false
       unpinned-uses:
         disable: false
-      # TODO
-      use-trusted-publishing:
-        disable: true
   rust-lang/rust-analyzer:
     rules:
       artipacked:
