@@ -152,6 +152,8 @@ repositories:
         disable: false
       superfluous-actions:
         disable: false
+      template-injection:
+        disable: false
       unpinned-uses:
         disable: false
       # TODO
