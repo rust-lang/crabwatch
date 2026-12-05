@@ -140,15 +140,26 @@ repositories:
         disable: true
   rust-lang/libz-sys:
     rules:
+      artipacked:
+        disable: false
+      excessive-permissions:
+        disable: false
+      github-app:
+        disable: false
       ref-version-mismatch:
         disable: false
       stale-action-refs:
         disable: false
+      superfluous-actions:
+        disable: false
+      template-injection:
+        disable: false
+      undocumented-permissions:
+        disable: false
+      unpinned-images:
+        disable: false
       unpinned-uses:
         disable: false
-      # TODO
-      use-trusted-publishing:
-        disable: true
   rust-lang/rust-analyzer:
     rules:
       artipacked:
