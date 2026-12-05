@@ -142,6 +142,8 @@ repositories:
     rules:
       artipacked:
         disable: false
+      excessive-permissions:
+        disable: false
       ref-version-mismatch:
         disable: false
       stale-action-refs:
