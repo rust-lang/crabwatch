@@ -68,3 +68,48 @@ jobs:
           persona: pedantic
           # Pinned, so that ci.yml can use the same version.
           version: 1.33.1
+
+      # `!cancelled()` runs this step even if zizmor fails, so that both checks
+      # report their findings. Repositories without a GitHub Actions lockfile
+      # skip it.
+      - name: Verify actions lockfile
+        if: ${{ !cancelled() && hashFiles('.github/workflows/actions.lock') != '' }}
+        shell: bash
+        env:
+          # gh-actions-lock reads the locked actions through the GitHub API.
+          GH_TOKEN: ${{ github.token }}
+          # renovate: datasource=github-releases depName=github/gh-actions-lock
+          CRABWATCH_GH_ACTIONS_LOCK_VERSION: v0.5.1
+        run: |
+          gh release download "$CRABWATCH_GH_ACTIONS_LOCK_VERSION" --repo github/gh-actions-lock \
+            --pattern linux-amd64 --output "$RUNNER_TEMP/gh-actions-lock"
+          gh release verify-asset "$CRABWATCH_GH_ACTIONS_LOCK_VERSION" "$RUNNER_TEMP/gh-actions-lock" \
+            --repo github/gh-actions-lock
+          chmod +x "$RUNNER_TEMP/gh-actions-lock"
+
+          # Only verify the workflows listed in the lockfile: the other workflows
+          # aren't locked, and `--verify` without workflow paths fails on them.
+          # Skip listed workflows that were deleted: passing them fails, while
+          # gh-actions-lock itself only reports their entries as a notice.
+          listed=$(yq '(.workflows // {}) | keys | .[]' .github/workflows/actions.lock)
+          workflows=()
+          while IFS= read -r workflow; do
+            if [[ -f "$workflow" ]]; then
+              workflows+=("$workflow")
+            fi
+          done <<< "$listed"
+          # Don't let a malformed or stale lockfile pass unchecked.
+          if (( ${#workflows[@]} == 0 )); then
+            echo '::error file=.github/workflows/actions.lock::The actions lockfile lists no existing workflow. Regenerate it with `gh actions-lock`, or delete it.'
+            exit 1
+          fi
+
+          # Don't pass `--fail-on-warning`: warnings don't make GitHub reject a
+          # workflow, and many are outside the repository's control, such as a
+          # moved upstream `v4` tag or an action's container image.
+          # `--ignore-local-actions`: otherwise any `./` action that uses remote
+          # actions fails the check, even if the lockfile has their entries.
+          # gh-actions-lock can't check them, but GitHub fails the job if one is
+          # missing.
+          # `--` makes sure that workflow paths aren't parsed as options.
+          "$RUNNER_TEMP/gh-actions-lock" --verify --ignore-local-actions -- "${workflows[@]}"
