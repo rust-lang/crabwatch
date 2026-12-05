@@ -140,6 +140,8 @@ repositories:
         disable: true
   rust-lang/libz-sys:
     rules:
+      artipacked:
+        disable: false
       ref-version-mismatch:
         disable: false
       stale-action-refs:
