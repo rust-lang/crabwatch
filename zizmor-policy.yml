@@ -838,3 +838,7 @@ repositories:
         disable: false
       unpinned-uses:
         disable: false
+  rust-lang/rustlings:
+    rules:
+      artipacked:
+        disable: false
