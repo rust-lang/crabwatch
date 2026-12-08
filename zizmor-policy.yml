@@ -174,7 +174,7 @@ repositories:
         disable: false
       cache-poisoning:
         # TODO
-        disable: true
+        ignore: [release.yaml]
   rust-lang/rust-bindgen:
     rules:
       dangerous-triggers:
