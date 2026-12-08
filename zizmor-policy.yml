@@ -455,7 +455,7 @@ repositories:
     rules:
       self-repository:
         # TODO
-        disable: true
+        ignore: [ci.yml, cron.yml]
   rust-lang/rustc_codegen_gcc:
     rules:
       artipacked:
