@@ -177,10 +177,6 @@ repositories:
         ignore: [release.yaml]
   rust-lang/rust-bindgen:
     rules:
-      dangerous-triggers:
-        # publish.yml runs on workflow_run after Release, which also runs for PRs.
-        # The workflow is currently disabled manually (someone turned it off using the "Disable workflow" option in the Actions tab).
-        disable: true
       # TODO
       use-trusted-publishing:
         disable: true
