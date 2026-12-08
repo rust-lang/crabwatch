@@ -268,7 +268,7 @@ repositories:
         disable: false
       cache-poisoning:
         # TODO
-        disable: true
+        ignore: [ci.yaml]
   rust-lang/crabwatch:
     # Opt in to the disabled audits that pass for this repository.
     rules:
