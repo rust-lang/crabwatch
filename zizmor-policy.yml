@@ -135,9 +135,9 @@ repositories:
     # Fixing lints it's not worth it.
     rules:
       adhoc-packages:
-        disable: true
+        ignore: [publish.yml]
       archived-uses:
-        disable: true
+        ignore: [publish.yml, ci.yml]
   rust-lang/libz-sys:
     rules:
       artipacked:
@@ -174,21 +174,12 @@ repositories:
         disable: false
       cache-poisoning:
         # TODO
-        disable: true
-  rust-lang/rust-bindgen:
-    rules:
-      dangerous-triggers:
-        # publish.yml runs on workflow_run after Release, which also runs for PRs.
-        # The workflow is currently disabled manually (someone turned it off using the "Disable workflow" option in the Actions tab).
-        disable: true
-      # TODO
-      use-trusted-publishing:
-        disable: true
+        ignore: [release.yaml]
   rust-lang/beyond-refs:
     rules:
       unpinned-tools:
         # TODO
-        disable: true
+        ignore: [mdbook.yml, field-projections-ci.yml]
   rust-lang/cc-rs:
     rules:
       artipacked:
@@ -215,7 +206,7 @@ repositories:
     rules:
       obfuscation:
         # TODO
-        disable: true
+        ignore: [ci.yml]
   rust-lang/rust-clippy:
     rules:
       artipacked:
@@ -240,10 +231,10 @@ repositories:
         disable: false
       cache-poisoning:
         # TODO
-        disable: true
+        ignore: [deploy.yml]
       dangerous-triggers:
         # Existing workflow_run trigger for lintcheck summary comments.
-        disable: true
+        ignore: [lintcheck_summary.yml]
   rust-lang/rustup:
     rules:
       artipacked:
@@ -268,7 +259,7 @@ repositories:
         disable: false
       cache-poisoning:
         # TODO
-        disable: true
+        ignore: [ci.yaml]
   rust-lang/crabwatch:
     # Opt in to the disabled audits that pass for this repository.
     rules:
@@ -384,7 +375,7 @@ repositories:
     rules:
       dangerous-triggers:
         # Existing workflow_run trigger for sync-team dry runs.
-        disable: true
+        ignore: [dry-run.yml]
       unsafe-checkout:
         # TODO
         ignore: [dry-run.yml]
@@ -406,7 +397,7 @@ repositories:
         disable: false
       dangerous-triggers:
         # Existing workflow_run trigger for PR check comments.
-        disable: true
+        ignore: [comment-on-check-output.yml]
   rust-lang/bors:
     rules:
       artipacked:
@@ -455,7 +446,7 @@ repositories:
     rules:
       self-repository:
         # TODO
-        disable: true
+        ignore: [ci.yml, cron.yml]
   rust-lang/rustc_codegen_gcc:
     rules:
       artipacked:
