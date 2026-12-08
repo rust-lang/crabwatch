@@ -135,7 +135,7 @@ repositories:
     # Fixing lints it's not worth it.
     rules:
       adhoc-packages:
-        disable: true
+        ignore: [publish.yml]
       archived-uses:
         disable: true
   rust-lang/libz-sys:
