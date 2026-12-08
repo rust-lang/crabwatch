@@ -384,7 +384,7 @@ repositories:
     rules:
       dangerous-triggers:
         # Existing workflow_run trigger for sync-team dry runs.
-        disable: true
+        ignore: [dry-run.yml]
       unsafe-checkout:
         # TODO
         ignore: [dry-run.yml]
