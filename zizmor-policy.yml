@@ -175,11 +175,6 @@ repositories:
       cache-poisoning:
         # TODO
         ignore: [release.yaml]
-  rust-lang/rust-bindgen:
-    rules:
-      # TODO
-      use-trusted-publishing:
-        disable: true
   rust-lang/beyond-refs:
     rules:
       unpinned-tools:
