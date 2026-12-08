@@ -188,7 +188,7 @@ repositories:
     rules:
       unpinned-tools:
         # TODO
-        disable: true
+        ignore: [mdbook.yml, field-projections-ci.yml]
   rust-lang/cc-rs:
     rules:
       artipacked:
