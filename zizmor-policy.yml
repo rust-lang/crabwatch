@@ -243,7 +243,7 @@ repositories:
         disable: true
       dangerous-triggers:
         # Existing workflow_run trigger for lintcheck summary comments.
-        disable: true
+        ignore: [lintcheck_summary.yml]
   rust-lang/rustup:
     rules:
       artipacked:
