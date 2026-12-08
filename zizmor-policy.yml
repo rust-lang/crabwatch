@@ -215,7 +215,7 @@ repositories:
     rules:
       obfuscation:
         # TODO
-        disable: true
+        ignore: [ci.yml]
   rust-lang/rust-clippy:
     rules:
       artipacked:
