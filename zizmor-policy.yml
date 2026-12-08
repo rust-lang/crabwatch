@@ -240,7 +240,7 @@ repositories:
         disable: false
       cache-poisoning:
         # TODO
-        disable: true
+        ignore: [deploy.yml]
       dangerous-triggers:
         # Existing workflow_run trigger for lintcheck summary comments.
         ignore: [lintcheck_summary.yml]
