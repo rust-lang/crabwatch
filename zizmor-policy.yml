@@ -137,7 +137,7 @@ repositories:
       adhoc-packages:
         ignore: [publish.yml]
       archived-uses:
-        disable: true
+        ignore: [publish.yml, ci.yml]
   rust-lang/libz-sys:
     rules:
       artipacked:
