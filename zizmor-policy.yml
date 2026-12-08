@@ -406,7 +406,7 @@ repositories:
         disable: false
       dangerous-triggers:
         # Existing workflow_run trigger for PR check comments.
-        disable: true
+        ignore: [comment-on-check-output.yml]
   rust-lang/bors:
     rules:
       artipacked:
