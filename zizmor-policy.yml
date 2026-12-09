@@ -871,3 +871,10 @@ repositories:
         disable: false
       unpinned-images:
         disable: false
+      unpinned-uses:
+        disable: false
+        config:
+          policies:
+            "*": hash-pin
+            # See: https://github.com/rust-lang/crabwatch/issues/159
+            "google/oss-fuzz/*": ref-pin
