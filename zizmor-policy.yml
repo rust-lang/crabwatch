@@ -851,3 +851,7 @@ repositories:
         disable: false
       unpinned-uses:
         disable: false
+  rust-lang/flate2-rs:
+    rules:
+      artipacked:
+        disable: false
