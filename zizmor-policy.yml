@@ -878,3 +878,7 @@ repositories:
             "*": hash-pin
             # See: https://github.com/rust-lang/crabwatch/issues/159
             "google/oss-fuzz/*": ref-pin
+  rust-lang/cargo:
+    rules:
+      artipacked:
+        disable: false
