@@ -20,6 +20,8 @@ default:
       disable: false
     dependabot-execution:
       disable: false
+    github-app:
+      disable: false
     github-env:
       disable: false
     hardcoded-container-credentials:
@@ -87,8 +89,6 @@ default:
     forbidden-uses:
       # Does nothing by default; it must be configured to use it.
       disable: true
-    github-app:
-      disable: true
     ref-version-mismatch:
       disable: true
     secrets-outside-env:
@@ -116,8 +116,6 @@ repositories:
         disable: false
       excessive-permissions:
         disable: false
-      github-app:
-        disable: false
       ref-version-mismatch:
         disable: false
       stale-action-refs:
@@ -143,8 +141,6 @@ repositories:
       artipacked:
         disable: false
       excessive-permissions:
-        disable: false
-      github-app:
         disable: false
       ref-version-mismatch:
         disable: false
@@ -175,6 +171,9 @@ repositories:
       cache-poisoning:
         # TODO
         ignore: [release.yaml]
+      github-app:
+        # TODO
+        ignore: [update-generated.yml]
   rust-lang/beyond-refs:
     rules:
       unpinned-tools:
@@ -185,8 +184,6 @@ repositories:
       artipacked:
         disable: false
       excessive-permissions:
-        disable: false
-      github-app:
         disable: false
       ref-version-mismatch:
         disable: false
@@ -213,8 +210,6 @@ repositories:
         disable: false
       excessive-permissions:
         disable: false
-      github-app:
-        disable: false
       ref-version-mismatch:
         disable: false
       stale-action-refs:
@@ -240,8 +235,6 @@ repositories:
       artipacked:
         disable: false
       excessive-permissions:
-        disable: false
-      github-app:
         disable: false
       ref-version-mismatch:
         disable: false
@@ -273,8 +266,6 @@ repositories:
         disable: false
       excessive-permissions:
         disable: false
-      github-app:
-        disable: false
       misfeature:
         disable: false
       ref-version-mismatch:
@@ -305,6 +296,9 @@ repositories:
         disable: false
       unpinned-uses:
         disable: false
+      github-app:
+        # TODO
+        ignore: [rustc-pull.yml]
   rust-lang/a-mir-formality:
     rules:
       excessive-permissions:
@@ -357,8 +351,6 @@ repositories:
         disable: false
       excessive-permissions:
         disable: false
-      github-app:
-        disable: false
       ref-version-mismatch:
         disable: false
       stale-action-refs:
@@ -376,14 +368,15 @@ repositories:
       dangerous-triggers:
         # Existing workflow_run trigger for sync-team dry runs.
         ignore: [dry-run.yml]
+      github-app:
+        # sync-team's dry run reads every repository of each organization it manages.
+        ignore: [action.yml]
       unsafe-checkout:
         # TODO
         ignore: [dry-run.yml]
   rust-lang/this-week-in-rust:
     rules:
       artipacked:
-        disable: false
-      github-app:
         disable: false
       ref-version-mismatch:
         disable: false
@@ -404,8 +397,6 @@ repositories:
         disable: false
       excessive-permissions:
         disable: false
-      github-app:
-        disable: false
       ref-version-mismatch:
         disable: false
       stale-action-refs:
@@ -425,8 +416,6 @@ repositories:
       artipacked:
         disable: false
       excessive-permissions:
-        disable: false
-      github-app:
         disable: false
       ref-version-mismatch:
         disable: false
@@ -453,8 +442,6 @@ repositories:
         disable: false
       excessive-permissions:
         disable: false
-      github-app:
-        disable: false
       ref-version-mismatch:
         disable: false
       stale-action-refs:
@@ -474,8 +461,6 @@ repositories:
       artipacked:
         disable: false
       excessive-permissions:
-        disable: false
-      github-app:
         disable: false
       ref-version-mismatch:
         disable: false
@@ -497,8 +482,6 @@ repositories:
         disable: false
       excessive-permissions:
         disable: false
-      github-app:
-        disable: false
       ref-version-mismatch:
         disable: false
       stale-action-refs:
@@ -518,8 +501,6 @@ repositories:
       artipacked:
         disable: false
       excessive-permissions:
-        disable: false
-      github-app:
         disable: false
       ref-version-mismatch:
         disable: false
@@ -541,8 +522,6 @@ repositories:
         disable: false
       excessive-permissions:
         disable: false
-      github-app:
-        disable: false
       ref-version-mismatch:
         disable: false
       stale-action-refs:
@@ -562,8 +541,6 @@ repositories:
       artipacked:
         disable: false
       excessive-permissions:
-        disable: false
-      github-app:
         disable: false
       ref-version-mismatch:
         disable: false
@@ -593,8 +570,6 @@ repositories:
         disable: false
       excessive-permissions:
         disable: false
-      github-app:
-        disable: false
       ref-version-mismatch:
         disable: false
       stale-action-refs:
@@ -614,8 +589,6 @@ repositories:
       artipacked:
         disable: false
       excessive-permissions:
-        disable: false
-      github-app:
         disable: false
       ref-version-mismatch:
         disable: false
@@ -637,8 +610,6 @@ repositories:
         disable: false
       excessive-permissions:
         disable: false
-      github-app:
-        disable: false
       ref-version-mismatch:
         disable: false
       stale-action-refs:
@@ -658,8 +629,6 @@ repositories:
       artipacked:
         disable: false
       excessive-permissions:
-        disable: false
-      github-app:
         disable: false
       ref-version-mismatch:
         disable: false
@@ -681,8 +650,6 @@ repositories:
         disable: false
       excessive-permissions:
         disable: false
-      github-app:
-        disable: false
       ref-version-mismatch:
         disable: false
       stale-action-refs:
@@ -702,8 +669,6 @@ repositories:
       artipacked:
         disable: false
       excessive-permissions:
-        disable: false
-      github-app:
         disable: false
       ref-version-mismatch:
         disable: false
@@ -725,8 +690,6 @@ repositories:
         disable: false
       excessive-permissions:
         disable: false
-      github-app:
-        disable: false
       ref-version-mismatch:
         disable: false
       stale-action-refs:
@@ -746,8 +709,6 @@ repositories:
       artipacked:
         disable: false
       excessive-permissions:
-        disable: false
-      github-app:
         disable: false
       ref-version-mismatch:
         disable: false
@@ -769,8 +730,6 @@ repositories:
         disable: false
       excessive-permissions:
         disable: false
-      github-app:
-        disable: false
       ref-version-mismatch:
         disable: false
       stale-action-refs:
@@ -790,8 +749,6 @@ repositories:
       artipacked:
         disable: false
       excessive-permissions:
-        disable: false
-      github-app:
         disable: false
       ref-version-mismatch:
         disable: false
@@ -813,8 +770,6 @@ repositories:
         disable: false
       excessive-permissions:
         disable: false
-      github-app:
-        disable: false
       ref-version-mismatch:
         disable: false
       stale-action-refs:
@@ -835,8 +790,6 @@ repositories:
         disable: false
       excessive-permissions:
         disable: false
-      github-app:
-        disable: false
       ref-version-mismatch:
         disable: false
       stale-action-refs:
@@ -856,8 +809,6 @@ repositories:
       artipacked:
         disable: false
       excessive-permissions:
-        disable: false
-      github-app:
         disable: false
       ref-version-mismatch:
         disable: false
@@ -884,8 +835,6 @@ repositories:
         disable: false
       excessive-permissions:
         disable: false
-      github-app:
-        disable: false
       ref-version-mismatch:
         disable: false
       stale-action-refs:
@@ -905,8 +854,6 @@ repositories:
       artipacked:
         disable: false
       excessive-permissions:
-        disable: false
-      github-app:
         disable: false
       ref-version-mismatch:
         disable: false
