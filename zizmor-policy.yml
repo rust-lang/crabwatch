@@ -761,3 +761,5 @@ repositories:
         disable: false
       excessive-permissions:
         disable: false
+      stale-action-refs:
+        disable: false
