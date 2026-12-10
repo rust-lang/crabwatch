@@ -42,6 +42,8 @@ default:
       disable: false
     ref-confusion:
       disable: false
+    ref-version-mismatch:
+      disable: false
     secrets-inherit:
       disable: false
     self-hosted-runner:
@@ -89,8 +91,6 @@ default:
     forbidden-uses:
       # Does nothing by default; it must be configured to use it.
       disable: true
-    ref-version-mismatch:
-      disable: true
     secrets-outside-env:
       # TODO: This lint requires the auditor persona,
       # while crabwatch uses the pedantic persona.
@@ -116,8 +116,6 @@ repositories:
         disable: false
       excessive-permissions:
         disable: false
-      ref-version-mismatch:
-        disable: false
       stale-action-refs:
         disable: false
       superfluous-actions:
@@ -142,8 +140,6 @@ repositories:
         disable: false
       excessive-permissions:
         disable: false
-      ref-version-mismatch:
-        disable: false
       stale-action-refs:
         disable: false
       superfluous-actions:
@@ -159,8 +155,6 @@ repositories:
   rust-lang/rust-analyzer:
     rules:
       artipacked:
-        disable: false
-      ref-version-mismatch:
         disable: false
       stale-action-refs:
         disable: false
@@ -185,8 +179,6 @@ repositories:
         disable: false
       excessive-permissions:
         disable: false
-      ref-version-mismatch:
-        disable: false
       stale-action-refs:
         disable: false
       superfluous-actions:
@@ -209,8 +201,6 @@ repositories:
       artipacked:
         disable: false
       excessive-permissions:
-        disable: false
-      ref-version-mismatch:
         disable: false
       stale-action-refs:
         disable: false
@@ -235,8 +225,6 @@ repositories:
       artipacked:
         disable: false
       excessive-permissions:
-        disable: false
-      ref-version-mismatch:
         disable: false
       stale-action-refs:
         disable: false
@@ -268,8 +256,6 @@ repositories:
         disable: false
       misfeature:
         disable: false
-      ref-version-mismatch:
-        disable: false
       stale-action-refs:
         disable: false
       superfluous-actions:
@@ -286,8 +272,6 @@ repositories:
     rules:
       excessive-permissions:
         disable: false
-      ref-version-mismatch:
-        disable: false
       stale-action-refs:
         disable: false
       superfluous-actions:
@@ -303,8 +287,6 @@ repositories:
     rules:
       excessive-permissions:
         disable: false
-      ref-version-mismatch:
-        disable: false
       stale-action-refs:
         disable: false
       unpinned-uses:
@@ -313,32 +295,24 @@ repositories:
     rules:
       excessive-permissions:
         disable: false
-      ref-version-mismatch:
-        disable: false
       stale-action-refs:
         disable: false
       unpinned-uses:
         disable: false
   rust-lang/rustup-components-history:
     rules:
-      ref-version-mismatch:
-        disable: false
       stale-action-refs:
         disable: false
       unpinned-uses:
         disable: false
   rust-lang/rust-forge:
     rules:
-      ref-version-mismatch:
-        disable: false
       stale-action-refs:
         disable: false
       unpinned-uses:
         disable: false
   rust-lang/rustc-hash:
     rules:
-      ref-version-mismatch:
-        disable: false
       stale-action-refs:
         disable: false
       superfluous-actions:
@@ -350,8 +324,6 @@ repositories:
       artipacked:
         disable: false
       excessive-permissions:
-        disable: false
-      ref-version-mismatch:
         disable: false
       stale-action-refs:
         disable: false
@@ -378,8 +350,6 @@ repositories:
     rules:
       artipacked:
         disable: false
-      ref-version-mismatch:
-        disable: false
       stale-action-refs:
         disable: false
       superfluous-actions:
@@ -396,8 +366,6 @@ repositories:
       artipacked:
         disable: false
       excessive-permissions:
-        disable: false
-      ref-version-mismatch:
         disable: false
       stale-action-refs:
         disable: false
@@ -416,8 +384,6 @@ repositories:
       artipacked:
         disable: false
       excessive-permissions:
-        disable: false
-      ref-version-mismatch:
         disable: false
       stale-action-refs:
         disable: false
@@ -442,8 +408,6 @@ repositories:
         disable: false
       excessive-permissions:
         disable: false
-      ref-version-mismatch:
-        disable: false
       stale-action-refs:
         disable: false
       superfluous-actions:
@@ -461,8 +425,6 @@ repositories:
       artipacked:
         disable: false
       excessive-permissions:
-        disable: false
-      ref-version-mismatch:
         disable: false
       stale-action-refs:
         disable: false
@@ -482,8 +444,6 @@ repositories:
         disable: false
       excessive-permissions:
         disable: false
-      ref-version-mismatch:
-        disable: false
       stale-action-refs:
         disable: false
       superfluous-actions:
@@ -501,8 +461,6 @@ repositories:
       artipacked:
         disable: false
       excessive-permissions:
-        disable: false
-      ref-version-mismatch:
         disable: false
       stale-action-refs:
         disable: false
@@ -522,8 +480,6 @@ repositories:
         disable: false
       excessive-permissions:
         disable: false
-      ref-version-mismatch:
-        disable: false
       stale-action-refs:
         disable: false
       superfluous-actions:
@@ -542,8 +498,6 @@ repositories:
         disable: false
       excessive-permissions:
         disable: false
-      ref-version-mismatch:
-        disable: false
       stale-action-refs:
         disable: false
       superfluous-actions:
@@ -558,8 +512,6 @@ repositories:
         disable: false
   rust-lang/compiler-builtins:
     rules:
-      ref-version-mismatch:
-        disable: false
       stale-action-refs:
         disable: false
       unpinned-uses:
@@ -569,8 +521,6 @@ repositories:
       artipacked:
         disable: false
       excessive-permissions:
-        disable: false
-      ref-version-mismatch:
         disable: false
       stale-action-refs:
         disable: false
@@ -590,8 +540,6 @@ repositories:
         disable: false
       excessive-permissions:
         disable: false
-      ref-version-mismatch:
-        disable: false
       stale-action-refs:
         disable: false
       superfluous-actions:
@@ -609,8 +557,6 @@ repositories:
       artipacked:
         disable: false
       excessive-permissions:
-        disable: false
-      ref-version-mismatch:
         disable: false
       stale-action-refs:
         disable: false
@@ -630,8 +576,6 @@ repositories:
         disable: false
       excessive-permissions:
         disable: false
-      ref-version-mismatch:
-        disable: false
       stale-action-refs:
         disable: false
       superfluous-actions:
@@ -649,8 +593,6 @@ repositories:
       artipacked:
         disable: false
       excessive-permissions:
-        disable: false
-      ref-version-mismatch:
         disable: false
       stale-action-refs:
         disable: false
@@ -670,8 +612,6 @@ repositories:
         disable: false
       excessive-permissions:
         disable: false
-      ref-version-mismatch:
-        disable: false
       stale-action-refs:
         disable: false
       superfluous-actions:
@@ -689,8 +629,6 @@ repositories:
       artipacked:
         disable: false
       excessive-permissions:
-        disable: false
-      ref-version-mismatch:
         disable: false
       stale-action-refs:
         disable: false
@@ -710,8 +648,6 @@ repositories:
         disable: false
       excessive-permissions:
         disable: false
-      ref-version-mismatch:
-        disable: false
       stale-action-refs:
         disable: false
       superfluous-actions:
@@ -729,8 +665,6 @@ repositories:
       artipacked:
         disable: false
       excessive-permissions:
-        disable: false
-      ref-version-mismatch:
         disable: false
       stale-action-refs:
         disable: false
@@ -750,8 +684,6 @@ repositories:
         disable: false
       excessive-permissions:
         disable: false
-      ref-version-mismatch:
-        disable: false
       stale-action-refs:
         disable: false
       superfluous-actions:
@@ -769,8 +701,6 @@ repositories:
       artipacked:
         disable: false
       excessive-permissions:
-        disable: false
-      ref-version-mismatch:
         disable: false
       stale-action-refs:
         disable: false
@@ -790,8 +720,6 @@ repositories:
         disable: false
       excessive-permissions:
         disable: false
-      ref-version-mismatch:
-        disable: false
       stale-action-refs:
         disable: false
       superfluous-actions:
@@ -809,8 +737,6 @@ repositories:
       artipacked:
         disable: false
       excessive-permissions:
-        disable: false
-      ref-version-mismatch:
         disable: false
       stale-action-refs:
         disable: false
@@ -835,8 +761,6 @@ repositories:
         disable: false
       excessive-permissions:
         disable: false
-      ref-version-mismatch:
-        disable: false
       stale-action-refs:
         disable: false
       superfluous-actions:
@@ -855,8 +779,6 @@ repositories:
         disable: false
       excessive-permissions:
         disable: false
-      ref-version-mismatch:
-        disable: false
       stale-action-refs:
         disable: false
       superfluous-actions:
@@ -869,3 +791,8 @@ repositories:
         disable: false
       unpinned-uses:
         disable: false
+  rust-lang/rust-log-analyzer:
+    rules:
+      ref-version-mismatch:
+        # TODO: the `# master` comment on the simpleinfra action pin goes stale whenever master moves.
+        ignore: [main.yml]
