@@ -755,3 +755,19 @@ repositories:
       unpinned-images:
         # TODO: pin the postgres service image by digest.
         ignore: [ci.yml]
+  rust-lang/mdBook:
+    rules:
+      artipacked:
+        disable: false
+      excessive-permissions:
+        disable: false
+      stale-action-refs:
+        disable: false
+      superfluous-actions:
+        disable: false
+      template-injection:
+        disable: false
+      undocumented-permissions:
+        disable: false
+      unpinned-uses:
+        disable: false
