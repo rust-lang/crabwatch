@@ -52,6 +52,8 @@ default:
       disable: false
     typosquat-uses:
       disable: false
+    unpinned-images:
+      disable: false
     unpinned-tools:
       disable: false
     unredacted-secrets:
@@ -103,8 +105,6 @@ default:
       disable: true
     undocumented-permissions:
       disable: true
-    unpinned-images:
-      disable: true
     unpinned-uses:
       disable: true
 
@@ -121,8 +121,6 @@ repositories:
       superfluous-actions:
         disable: false
       undocumented-permissions:
-        disable: false
-      unpinned-images:
         disable: false
       unpinned-uses:
         disable: false
@@ -148,8 +146,6 @@ repositories:
         disable: false
       undocumented-permissions:
         disable: false
-      unpinned-images:
-        disable: false
       unpinned-uses:
         disable: false
   rust-lang/rust-analyzer:
@@ -168,6 +164,9 @@ repositories:
       github-app:
         # TODO
         ignore: [update-generated.yml]
+      unpinned-images:
+        # TODO: pin the manylinux, debian and rust:alpine container images by digest.
+        ignore: [release.yaml]
   rust-lang/beyond-refs:
     rules:
       unpinned-tools:
@@ -186,8 +185,6 @@ repositories:
       template-injection:
         disable: false
       undocumented-permissions:
-        disable: false
-      unpinned-images:
         disable: false
       unpinned-uses:
         disable: false
@@ -210,8 +207,6 @@ repositories:
         disable: false
       undocumented-permissions:
         disable: false
-      unpinned-images:
-        disable: false
       unpinned-uses:
         disable: false
       cache-poisoning:
@@ -233,8 +228,6 @@ repositories:
       template-injection:
         disable: false
       undocumented-permissions:
-        disable: false
-      unpinned-images:
         disable: false
       unpinned-uses:
         disable: false
@@ -264,8 +257,6 @@ repositories:
         disable: false
       undocumented-permissions:
         disable: false
-      unpinned-images:
-        disable: false
       unpinned-uses:
         disable: false
   rust-lang/josh-sync:
@@ -275,8 +266,6 @@ repositories:
       stale-action-refs:
         disable: false
       superfluous-actions:
-        disable: false
-      unpinned-images:
         disable: false
       unpinned-uses:
         disable: false
@@ -331,8 +320,6 @@ repositories:
         disable: false
       undocumented-permissions:
         disable: false
-      unpinned-images:
-        disable: false
       unpinned-uses:
         disable: false
   rust-lang/team:
@@ -354,8 +341,6 @@ repositories:
         disable: false
       superfluous-actions:
         disable: false
-      unpinned-images:
-        disable: false
       unpinned-uses:
         disable: false
       dangerous-triggers:
@@ -375,8 +360,6 @@ repositories:
         disable: false
       undocumented-permissions:
         disable: false
-      unpinned-images:
-        disable: false
       unpinned-uses:
         disable: false
   rust-lang/miri:
@@ -392,8 +375,6 @@ repositories:
       template-injection:
         disable: false
       undocumented-permissions:
-        disable: false
-      unpinned-images:
         disable: false
       unpinned-uses:
         disable: false
@@ -416,8 +397,6 @@ repositories:
         disable: false
       undocumented-permissions:
         disable: false
-      unpinned-images:
-        disable: false
       unpinned-uses:
         disable: false
   rust-lang/ar_archive_writer:
@@ -433,8 +412,6 @@ repositories:
       template-injection:
         disable: false
       undocumented-permissions:
-        disable: false
-      unpinned-images:
         disable: false
       unpinned-uses:
         disable: false
@@ -452,8 +429,6 @@ repositories:
         disable: false
       undocumented-permissions:
         disable: false
-      unpinned-images:
-        disable: false
       unpinned-uses:
         disable: false
   rust-lang/async-book:
@@ -469,8 +444,6 @@ repositories:
       template-injection:
         disable: false
       undocumented-permissions:
-        disable: false
-      unpinned-images:
         disable: false
       unpinned-uses:
         disable: false
@@ -488,8 +461,6 @@ repositories:
         disable: false
       undocumented-permissions:
         disable: false
-      unpinned-images:
-        disable: false
       unpinned-uses:
         disable: false
   rust-lang/rustc-dev-guide:
@@ -505,8 +476,6 @@ repositories:
       template-injection:
         disable: false
       undocumented-permissions:
-        disable: false
-      unpinned-images:
         disable: false
       unpinned-uses:
         disable: false
@@ -530,8 +499,6 @@ repositories:
         disable: false
       undocumented-permissions:
         disable: false
-      unpinned-images:
-        disable: false
       unpinned-uses:
         disable: false
   rust-lang/rustfmt:
@@ -547,8 +514,6 @@ repositories:
       template-injection:
         disable: false
       undocumented-permissions:
-        disable: false
-      unpinned-images:
         disable: false
       unpinned-uses:
         disable: false
@@ -566,8 +531,6 @@ repositories:
         disable: false
       undocumented-permissions:
         disable: false
-      unpinned-images:
-        disable: false
       unpinned-uses:
         disable: false
   rust-lang/literal-escaper:
@@ -583,8 +546,6 @@ repositories:
       template-injection:
         disable: false
       undocumented-permissions:
-        disable: false
-      unpinned-images:
         disable: false
       unpinned-uses:
         disable: false
@@ -602,8 +563,6 @@ repositories:
         disable: false
       undocumented-permissions:
         disable: false
-      unpinned-images:
-        disable: false
       unpinned-uses:
         disable: false
   rust-lang/wg-macros:
@@ -619,8 +578,6 @@ repositories:
       template-injection:
         disable: false
       undocumented-permissions:
-        disable: false
-      unpinned-images:
         disable: false
       unpinned-uses:
         disable: false
@@ -638,8 +595,6 @@ repositories:
         disable: false
       undocumented-permissions:
         disable: false
-      unpinned-images:
-        disable: false
       unpinned-uses:
         disable: false
   rust-lang/regex:
@@ -655,8 +610,6 @@ repositories:
       template-injection:
         disable: false
       undocumented-permissions:
-        disable: false
-      unpinned-images:
         disable: false
       unpinned-uses:
         disable: false
@@ -674,8 +627,6 @@ repositories:
         disable: false
       undocumented-permissions:
         disable: false
-      unpinned-images:
-        disable: false
       unpinned-uses:
         disable: false
   rust-lang/ssh2-rs:
@@ -691,8 +642,6 @@ repositories:
       template-injection:
         disable: false
       undocumented-permissions:
-        disable: false
-      unpinned-images:
         disable: false
       unpinned-uses:
         disable: false
@@ -710,8 +659,6 @@ repositories:
         disable: false
       undocumented-permissions:
         disable: false
-      unpinned-images:
-        disable: false
       unpinned-uses:
         disable: false
   rust-lang/rustlings:
@@ -728,8 +675,6 @@ repositories:
         disable: false
       undocumented-permissions:
         disable: false
-      unpinned-images:
-        disable: false
       unpinned-uses:
         disable: false
   rust-lang/flate2-rs:
@@ -745,8 +690,6 @@ repositories:
       template-injection:
         disable: false
       undocumented-permissions:
-        disable: false
-      unpinned-images:
         disable: false
       unpinned-uses:
         disable: false
@@ -769,8 +712,6 @@ repositories:
         disable: false
       undocumented-permissions:
         disable: false
-      unpinned-images:
-        disable: false
       unpinned-uses:
         disable: false
   rust-lang/rfcs:
@@ -787,8 +728,6 @@ repositories:
         disable: false
       undocumented-permissions:
         disable: false
-      unpinned-images:
-        disable: false
       unpinned-uses:
         disable: false
   rust-lang/rust-log-analyzer:
@@ -796,3 +735,23 @@ repositories:
       ref-version-mismatch:
         # TODO: the `# master` comment on the simpleinfra action pin goes stale whenever master moves.
         ignore: [main.yml]
+  rust-lang/jobserver-rs:
+    rules:
+      unpinned-images:
+        # TODO: pin the rust:alpine container image by digest.
+        ignore: [main.yml]
+  rust-lang/rust-bindgen:
+    rules:
+      unpinned-images:
+        # release.yml is generated by cargo-dist, and zizmor can't resolve its runtime-generated matrix container.
+        ignore: [release.yml]
+  rust-lang/rustc-perf:
+    rules:
+      unpinned-images:
+        # TODO: pin the postgres service images by digest.
+        ignore: [ci.yml]
+  rust-lang/triagebot:
+    rules:
+      unpinned-images:
+        # TODO: pin the postgres service image by digest.
+        ignore: [ci.yml]
