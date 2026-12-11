@@ -771,3 +771,19 @@ repositories:
         disable: false
       unpinned-uses:
         disable: false
+  rust-lang/rustc_public:
+    rules:
+      artipacked:
+        disable: false
+      excessive-permissions:
+        disable: false
+      stale-action-refs:
+        disable: false
+      superfluous-actions:
+        disable: false
+      template-injection:
+        disable: false
+      undocumented-permissions:
+        disable: false
+      unpinned-uses:
+        disable: false
