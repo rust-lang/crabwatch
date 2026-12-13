@@ -247,8 +247,6 @@ repositories:
         disable: false
       excessive-permissions:
         disable: false
-      misfeature:
-        disable: false
       stale-action-refs:
         disable: false
       superfluous-actions:
