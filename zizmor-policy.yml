@@ -750,6 +750,8 @@ repositories:
         ignore: [ci.yml]
   rust-lang/triagebot:
     rules:
+      unpinned-uses:
+        disable: false
       unpinned-images:
         # TODO: pin the postgres service image by digest.
         ignore: [ci.yml]
