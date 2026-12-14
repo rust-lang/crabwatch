@@ -812,3 +812,7 @@ repositories:
         disable: false
       unpinned-uses:
         disable: false
+  rust-lang/glob:
+    rules:
+      artipacked:
+        disable: false
