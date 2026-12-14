@@ -753,6 +753,8 @@ repositories:
         disable: false
       superfluous-actions:
         disable: false
+      template-injection:
+        disable: false
       unpinned-images:
         # TODO: pin the postgres service images by digest.
         ignore: [ci.yml]
