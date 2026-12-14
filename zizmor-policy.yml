@@ -745,6 +745,8 @@ repositories:
         ignore: [release.yml]
   rust-lang/rustc-perf:
     rules:
+      artipacked:
+        disable: false
       unpinned-images:
         # TODO: pin the postgres service images by digest.
         ignore: [ci.yml]
