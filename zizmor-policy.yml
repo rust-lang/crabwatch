@@ -745,9 +745,20 @@ repositories:
         ignore: [release.yml]
   rust-lang/rustc-perf:
     rules:
-      unpinned-images:
-        # TODO: pin the postgres service images by digest.
-        ignore: [ci.yml]
+      artipacked:
+        disable: false
+      excessive-permissions:
+        disable: false
+      stale-action-refs:
+        disable: false
+      superfluous-actions:
+        disable: false
+      template-injection:
+        disable: false
+      undocumented-permissions:
+        disable: false
+      unpinned-uses:
+        disable: false
   rust-lang/triagebot:
     rules:
       unpinned-images:
@@ -770,6 +781,22 @@ repositories:
       unpinned-uses:
         disable: false
   rust-lang/rustc_public:
+    rules:
+      artipacked:
+        disable: false
+      excessive-permissions:
+        disable: false
+      stale-action-refs:
+        disable: false
+      superfluous-actions:
+        disable: false
+      template-injection:
+        disable: false
+      undocumented-permissions:
+        disable: false
+      unpinned-uses:
+        disable: false
+  rust-lang/www.rust-lang.org:
     rules:
       artipacked:
         disable: false
