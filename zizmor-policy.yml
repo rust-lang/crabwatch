@@ -751,6 +751,8 @@ repositories:
         disable: false
       stale-action-refs:
         disable: false
+      superfluous-actions:
+        disable: false
       unpinned-images:
         # TODO: pin the postgres service images by digest.
         ignore: [ci.yml]
