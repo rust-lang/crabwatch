@@ -796,3 +796,7 @@ repositories:
         disable: false
       unpinned-uses:
         disable: false
+  rust-lang/www.rust-lang.org:
+    rules:
+      artipacked:
+        disable: false
