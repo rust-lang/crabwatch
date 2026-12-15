@@ -605,6 +605,8 @@ repositories:
         ignore: [main.yml]
   rust-lang/jobserver-rs:
     rules:
+      artipacked:
+        disable: false
       unpinned-images:
         # TODO: pin the rust:alpine container image by digest.
         ignore: [main.yml]
