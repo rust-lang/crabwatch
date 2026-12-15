@@ -609,6 +609,8 @@ repositories:
         disable: false
       excessive-permissions:
         disable: false
+      template-injection:
+        disable: false
       unpinned-images:
         # TODO: pin the rust:alpine container image by digest.
         ignore: [main.yml]
