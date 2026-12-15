@@ -613,6 +613,8 @@ repositories:
         disable: false
       undocumented-permissions:
         disable: false
+      unpinned-uses:
+        disable: false
       unpinned-images:
         # TODO: pin the rust:alpine container image by digest.
         ignore: [main.yml]
