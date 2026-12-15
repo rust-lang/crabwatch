@@ -607,6 +607,8 @@ repositories:
     rules:
       artipacked:
         disable: false
+      excessive-permissions:
+        disable: false
       unpinned-images:
         # TODO: pin the rust:alpine container image by digest.
         ignore: [main.yml]
