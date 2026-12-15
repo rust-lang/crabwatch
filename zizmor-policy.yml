@@ -50,6 +50,8 @@ default:
       disable: false
     self-repository:
       disable: false
+    stale-action-refs:
+      disable: false
     typosquat-uses:
       disable: false
     unpinned-images:
@@ -97,8 +99,6 @@ default:
       # TODO: This lint requires the auditor persona,
       # while crabwatch uses the pedantic persona.
       disable: true
-    stale-action-refs:
-      disable: true
     superfluous-actions:
       disable: true
     template-injection:
@@ -115,8 +115,6 @@ repositories:
       artipacked:
         disable: false
       excessive-permissions:
-        disable: false
-      stale-action-refs:
         disable: false
       superfluous-actions:
         disable: false
@@ -138,8 +136,6 @@ repositories:
         disable: false
       excessive-permissions:
         disable: false
-      stale-action-refs:
-        disable: false
       superfluous-actions:
         disable: false
       template-injection:
@@ -151,8 +147,6 @@ repositories:
   rust-lang/rust-analyzer:
     rules:
       artipacked:
-        disable: false
-      stale-action-refs:
         disable: false
       template-injection:
         disable: false
@@ -178,8 +172,6 @@ repositories:
         disable: false
       excessive-permissions:
         disable: false
-      stale-action-refs:
-        disable: false
       superfluous-actions:
         disable: false
       template-injection:
@@ -198,8 +190,6 @@ repositories:
       artipacked:
         disable: false
       excessive-permissions:
-        disable: false
-      stale-action-refs:
         disable: false
       superfluous-actions:
         disable: false
@@ -220,8 +210,6 @@ repositories:
       artipacked:
         disable: false
       excessive-permissions:
-        disable: false
-      stale-action-refs:
         disable: false
       superfluous-actions:
         disable: false
@@ -247,8 +235,6 @@ repositories:
         disable: false
       excessive-permissions:
         disable: false
-      stale-action-refs:
-        disable: false
       superfluous-actions:
         disable: false
       template-injection:
@@ -261,8 +247,6 @@ repositories:
     rules:
       excessive-permissions:
         disable: false
-      stale-action-refs:
-        disable: false
       superfluous-actions:
         disable: false
       unpinned-uses:
@@ -274,34 +258,24 @@ repositories:
     rules:
       excessive-permissions:
         disable: false
-      stale-action-refs:
-        disable: false
       unpinned-uses:
         disable: false
   rust-lang/stdarch:
     rules:
       excessive-permissions:
         disable: false
-      stale-action-refs:
-        disable: false
       unpinned-uses:
         disable: false
   rust-lang/rustup-components-history:
     rules:
-      stale-action-refs:
-        disable: false
       unpinned-uses:
         disable: false
   rust-lang/rust-forge:
     rules:
-      stale-action-refs:
-        disable: false
       unpinned-uses:
         disable: false
   rust-lang/rustc-hash:
     rules:
-      stale-action-refs:
-        disable: false
       superfluous-actions:
         disable: false
       unpinned-uses:
@@ -311,8 +285,6 @@ repositories:
       artipacked:
         disable: false
       excessive-permissions:
-        disable: false
-      stale-action-refs:
         disable: false
       template-injection:
         disable: false
@@ -335,8 +307,6 @@ repositories:
     rules:
       artipacked:
         disable: false
-      stale-action-refs:
-        disable: false
       superfluous-actions:
         disable: false
       unpinned-uses:
@@ -349,8 +319,6 @@ repositories:
       artipacked:
         disable: false
       excessive-permissions:
-        disable: false
-      stale-action-refs:
         disable: false
       superfluous-actions:
         disable: false
@@ -365,8 +333,6 @@ repositories:
       artipacked:
         disable: false
       excessive-permissions:
-        disable: false
-      stale-action-refs:
         disable: false
       superfluous-actions:
         disable: false
@@ -387,8 +353,6 @@ repositories:
         disable: false
       excessive-permissions:
         disable: false
-      stale-action-refs:
-        disable: false
       superfluous-actions:
         disable: false
       template-injection:
@@ -402,8 +366,6 @@ repositories:
       artipacked:
         disable: false
       excessive-permissions:
-        disable: false
-      stale-action-refs:
         disable: false
       superfluous-actions:
         disable: false
@@ -419,8 +381,6 @@ repositories:
         disable: false
       excessive-permissions:
         disable: false
-      stale-action-refs:
-        disable: false
       superfluous-actions:
         disable: false
       template-injection:
@@ -434,8 +394,6 @@ repositories:
       artipacked:
         disable: false
       excessive-permissions:
-        disable: false
-      stale-action-refs:
         disable: false
       superfluous-actions:
         disable: false
@@ -451,8 +409,6 @@ repositories:
         disable: false
       excessive-permissions:
         disable: false
-      stale-action-refs:
-        disable: false
       superfluous-actions:
         disable: false
       template-injection:
@@ -467,8 +423,6 @@ repositories:
         disable: false
       excessive-permissions:
         disable: false
-      stale-action-refs:
-        disable: false
       superfluous-actions:
         disable: false
       template-injection:
@@ -479,8 +433,6 @@ repositories:
         disable: false
   rust-lang/compiler-builtins:
     rules:
-      stale-action-refs:
-        disable: false
       unpinned-uses:
         disable: false
   rust-lang/rustc_codegen_cranelift:
@@ -488,8 +440,6 @@ repositories:
       artipacked:
         disable: false
       excessive-permissions:
-        disable: false
-      stale-action-refs:
         disable: false
       superfluous-actions:
         disable: false
@@ -505,8 +455,6 @@ repositories:
         disable: false
       excessive-permissions:
         disable: false
-      stale-action-refs:
-        disable: false
       superfluous-actions:
         disable: false
       template-injection:
@@ -520,8 +468,6 @@ repositories:
       artipacked:
         disable: false
       excessive-permissions:
-        disable: false
-      stale-action-refs:
         disable: false
       superfluous-actions:
         disable: false
@@ -537,8 +483,6 @@ repositories:
         disable: false
       excessive-permissions:
         disable: false
-      stale-action-refs:
-        disable: false
       superfluous-actions:
         disable: false
       template-injection:
@@ -552,8 +496,6 @@ repositories:
       artipacked:
         disable: false
       excessive-permissions:
-        disable: false
-      stale-action-refs:
         disable: false
       superfluous-actions:
         disable: false
@@ -569,8 +511,6 @@ repositories:
         disable: false
       excessive-permissions:
         disable: false
-      stale-action-refs:
-        disable: false
       superfluous-actions:
         disable: false
       template-injection:
@@ -584,8 +524,6 @@ repositories:
       artipacked:
         disable: false
       excessive-permissions:
-        disable: false
-      stale-action-refs:
         disable: false
       superfluous-actions:
         disable: false
@@ -601,8 +539,6 @@ repositories:
         disable: false
       excessive-permissions:
         disable: false
-      stale-action-refs:
-        disable: false
       superfluous-actions:
         disable: false
       template-injection:
@@ -616,8 +552,6 @@ repositories:
       artipacked:
         disable: false
       excessive-permissions:
-        disable: false
-      stale-action-refs:
         disable: false
       superfluous-actions:
         disable: false
@@ -633,8 +567,6 @@ repositories:
         disable: false
       excessive-permissions:
         disable: false
-      stale-action-refs:
-        disable: false
       superfluous-actions:
         disable: false
       template-injection:
@@ -648,8 +580,6 @@ repositories:
       artipacked:
         disable: false
       excessive-permissions:
-        disable: false
-      stale-action-refs:
         disable: false
       superfluous-actions:
         disable: false
@@ -665,8 +595,6 @@ repositories:
         disable: false
       excessive-permissions:
         disable: false
-      stale-action-refs:
-        disable: false
       superfluous-actions:
         disable: false
       template-injection:
@@ -680,8 +608,6 @@ repositories:
       artipacked:
         disable: false
       excessive-permissions:
-        disable: false
-      stale-action-refs:
         disable: false
       superfluous-actions:
         disable: false
@@ -702,8 +628,6 @@ repositories:
         disable: false
       excessive-permissions:
         disable: false
-      stale-action-refs:
-        disable: false
       superfluous-actions:
         disable: false
       template-injection:
@@ -718,8 +642,6 @@ repositories:
         disable: false
       excessive-permissions:
         disable: false
-      stale-action-refs:
-        disable: false
       superfluous-actions:
         disable: false
       template-injection:
@@ -733,6 +655,9 @@ repositories:
       ref-version-mismatch:
         # TODO: the `# master` comment on the simpleinfra action pin goes stale whenever master moves.
         ignore: [main.yml]
+      stale-action-refs:
+        # TODO: the `# master` comment on the simpleinfra action pin goes stale whenever master moves.
+        ignore: [main.yml]
   rust-lang/jobserver-rs:
     rules:
       unpinned-images:
@@ -740,6 +665,10 @@ repositories:
         ignore: [main.yml]
   rust-lang/rust-bindgen:
     rules:
+      stale-action-refs:
+        # TODO: Using a temporary fork with no tags/releases.
+        # See: https://github.com/rust-lang/rust-bindgen/pull/3544/changes/998798c4102daa719affffbc97564180712f27f8
+        ignore: [bindgen.yml]
       unpinned-images:
         # release.yml is generated by cargo-dist, and zizmor can't resolve its runtime-generated matrix container.
         ignore: [release.yml]
@@ -748,8 +677,6 @@ repositories:
       artipacked:
         disable: false
       excessive-permissions:
-        disable: false
-      stale-action-refs:
         disable: false
       superfluous-actions:
         disable: false
@@ -770,8 +697,6 @@ repositories:
         disable: false
       excessive-permissions:
         disable: false
-      stale-action-refs:
-        disable: false
       superfluous-actions:
         disable: false
       template-injection:
@@ -785,8 +710,6 @@ repositories:
       artipacked:
         disable: false
       excessive-permissions:
-        disable: false
-      stale-action-refs:
         disable: false
       superfluous-actions:
         disable: false
@@ -802,8 +725,6 @@ repositories:
         disable: false
       excessive-permissions:
         disable: false
-      stale-action-refs:
-        disable: false
       superfluous-actions:
         disable: false
       template-injection:
@@ -817,8 +738,6 @@ repositories:
       artipacked:
         disable: false
       excessive-permissions:
-        disable: false
-      stale-action-refs:
         disable: false
       superfluous-actions:
         disable: false
