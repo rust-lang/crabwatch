@@ -712,6 +712,8 @@ repositories:
         disable: false
       template-injection:
         disable: false
+      undocumented-permissions:
+        disable: false
   rust-lang/calendar-generation:
     rules:
       superfluous-actions:
