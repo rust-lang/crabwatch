@@ -714,6 +714,12 @@ repositories:
         disable: false
       undocumented-permissions:
         disable: false
+      unpinned-uses:
+        disable: false
+        config:
+          policies:
+            "*": hash-pin
+            "rust-lang/calendar-generation": ref-pin
   rust-lang/calendar-generation:
     rules:
       superfluous-actions:
