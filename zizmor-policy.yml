@@ -708,6 +708,8 @@ repositories:
     rules:
       artipacked:
         disable: false
+      excessive-permissions:
+        disable: false
       superfluous-actions:
         # TODO: Switch to rustup
         # Will be fixed by https://github.com/rust-lang/calendar/pull/144
