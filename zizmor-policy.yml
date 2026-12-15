@@ -722,6 +722,8 @@ repositories:
             "rust-lang/calendar-generation": ref-pin
   rust-lang/calendar-generation:
     rules:
+      artipacked:
+        disable: false
       superfluous-actions:
         # TODO: Switch to rustup
         # Will be fixed by https://github.com/rust-lang/calendar-generation/pull/17
