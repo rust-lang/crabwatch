@@ -753,6 +753,8 @@ repositories:
         ignore: [ci.yml]
   rust-lang/rust-mode:
     rules:
+      artipacked:
+        disable: false
       superfluous-actions:
         # TODO: Switch to rustup
         # Will be fixed by https://github.com/rust-lang/rust-mode/pull/595
