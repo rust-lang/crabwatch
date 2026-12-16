@@ -753,10 +753,16 @@ repositories:
         ignore: [ci.yml]
   rust-lang/rust-mode:
     rules:
-      superfluous-actions:
-        # TODO: Switch to rustup
-        # Will be fixed by https://github.com/rust-lang/rust-mode/pull/595
-        ignore: [test.yml]
+      artipacked:
+        disable: false
+      excessive-permissions:
+        disable: false
+      template-injection:
+        disable: false
+      undocumented-permissions:
+        disable: false
+      unpinned-uses:
+        disable: false
   rust-lang/pkg-config-rs:
     rules:
       superfluous-actions:
