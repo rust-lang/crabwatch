@@ -759,6 +759,8 @@ repositories:
         disable: false
       template-injection:
         disable: false
+      undocumented-permissions:
+        disable: false
   rust-lang/pkg-config-rs:
     rules:
       superfluous-actions:
