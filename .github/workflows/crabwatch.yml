@@ -65,6 +65,6 @@ jobs:
           inputs: .github/
           # Don't fail on repositories without GitHub Actions workflows.
           fail-on-no-inputs: false
-          persona: pedantic
+          persona: auditor
           # Pinned, so that ci.yml can use the same version.
           version: 1.33.1

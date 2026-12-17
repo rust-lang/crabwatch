@@ -98,8 +98,6 @@ default:
       # Does nothing by default; it must be configured to use it.
       disable: true
     secrets-outside-env:
-      # TODO: This lint requires the auditor persona,
-      # while crabwatch uses the pedantic persona.
       disable: true
     template-injection:
       disable: true
@@ -169,6 +167,7 @@ repositories:
     rules:
       artipacked:
         disable: false
+        ignore: [regenerate-target-info.yml, regenerate-windows-sys.yml]
       excessive-permissions:
         disable: false
       template-injection:
@@ -227,6 +226,8 @@ repositories:
       dependabot-cooldown:
         disable: false
       excessive-permissions:
+        disable: false
+      secrets-outside-env:
         disable: false
       template-injection:
         disable: false
@@ -408,6 +409,9 @@ repositories:
         disable: false
   rust-lang/compiler-builtins:
     rules:
+      self-hosted-runner:
+        # The matrix uses a self-hosted runner for PowerPC64 musl.
+        ignore: [main.yaml]
       unpinned-uses:
         disable: false
   rust-lang/rustc_codegen_cranelift:
@@ -662,6 +666,7 @@ repositories:
     rules:
       artipacked:
         disable: false
+        ignore: [deploy.yml, update-dependencies.yml]
       excessive-permissions:
         disable: false
       template-injection:
