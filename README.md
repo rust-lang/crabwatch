@@ -13,7 +13,7 @@ It provides:
 
 ## Checks
 
-Crabwatch runs [zizmor](https://docs.zizmor.sh/) with the
+Crabwatch runs [zizmor](https://docs.zizmor.sh/) with the `auditor` persona and the
 [`zizmor-policy.yml`](./zizmor-policy.yml) policy, maintained by the Rust
 Infrastructure team. Its `default` section contains the shared zizmor
 configuration, and `repositories` contains repository-specific overrides.
@@ -114,8 +114,8 @@ Until then, it would help us a lot if you fix zizmor findings in your repository
 To check what zizmor lints fail for your repository:
 
 1. [Install zizmor](https://docs.zizmor.sh/installation/).
-2. Run `zizmor .` in the root directory of your repository.
-   Or `zizmor . --persona=pedantic` if you already pass the basic checks.
+2. Run `zizmor --persona auditor .` in the root directory of your
+   repository to check for findings, including lints disabled by Crabwatch.
 3. Open PRs in your repository to fix those.
 4. Once fixed, open a PR in this repository to enable the lints you solved, so that
    if they are re-introduced in the future, crabwatch will catch them. Example

@@ -22,7 +22,7 @@ fn zizmor_command(github_path: &Path, config_path: &Path, github_token: &str) ->
         .arg("--config")
         .arg(config_path)
         .arg("--persona")
-        .arg("pedantic")
+        .arg("auditor")
         // Fail on GitHub workflow syntax error.
         .arg("--strict-collection")
         .arg(github_path);
