@@ -46,6 +46,8 @@ default:
       disable: false
     secrets-inherit:
       disable: false
+    secrets-outside-env:
+      disable: false
     self-hosted-runner:
       disable: false
     self-repository:
@@ -97,8 +99,6 @@ default:
     forbidden-uses:
       # Does nothing by default; it must be configured to use it.
       disable: true
-    secrets-outside-env:
-      disable: true
     template-injection:
       disable: true
     undocumented-permissions:
@@ -126,6 +126,8 @@ repositories:
         ignore: [publish.yml]
       archived-uses:
         ignore: [publish.yml, ci.yml]
+      secrets-outside-env:
+        ignore: [ci.yml]
   rust-lang/libz-sys:
     rules:
       artipacked:
@@ -152,6 +154,8 @@ repositories:
       github-app:
         # TODO
         ignore: [update-generated.yml]
+      secrets-outside-env:
+        ignore: [coverage.yaml, metrics.yaml, update-generated.yml]
       superfluous-actions:
         # TODO: Switch to gh pr create
         ignore: [update-generated.yml]
@@ -199,6 +203,8 @@ repositories:
       dangerous-triggers:
         # Existing workflow_run trigger for lintcheck summary comments.
         ignore: [lintcheck_summary.yml]
+      secrets-outside-env:
+        ignore: [deploy.yml]
   rust-lang/rustup:
     rules:
       artipacked:
@@ -214,6 +220,8 @@ repositories:
       cache-poisoning:
         # TODO
         ignore: [ci.yaml]
+      secrets-outside-env:
+        ignore: [ci.yaml]
   rust-lang/crabwatch:
     # Opt in to the disabled audits that pass for this repository.
     rules:
@@ -226,8 +234,6 @@ repositories:
       dependabot-cooldown:
         disable: false
       excessive-permissions:
-        disable: false
-      secrets-outside-env:
         disable: false
       template-injection:
         disable: false
@@ -291,6 +297,8 @@ repositories:
       github-app:
         # sync-team's dry run reads every repository of each organization it manages.
         ignore: [action.yml]
+      secrets-outside-env:
+        ignore: [dry-run.yml]
       unsafe-checkout:
         # TODO
         ignore: [dry-run.yml]
@@ -327,8 +335,12 @@ repositories:
         disable: false
       unpinned-uses:
         disable: false
+      secrets-outside-env:
+        ignore: [ci.yml, sysroots.yml]
   rust-lang/rust-playground:
     rules:
+      secrets-outside-env:
+        ignore: [ci.yml, cron.yml]
       self-repository:
         # TODO
         ignore: [ci.yml, cron.yml]
@@ -774,3 +786,23 @@ repositories:
         # TODO: Switch to rustup
         # Will be fixed by https://github.com/rust-lang/pkg-config-rs/pull/200
         ignore: [ci.yml]
+  rust-lang/crater:
+    rules:
+      secrets-outside-env:
+        ignore: [ci.yml]
+  rust-lang/docker-rust:
+    rules:
+      secrets-outside-env:
+        ignore: [mirror_stable.yml, nightly.yml]
+  rust-lang/miri-test-libstd:
+    rules:
+      secrets-outside-env:
+        ignore: [ci.yml]
+  rust-lang/rust-repos:
+    rules:
+      secrets-outside-env:
+        ignore: [updater.yml]
+  rust-lang/rustc-pr-tracking:
+    rules:
+      secrets-outside-env:
+        ignore: [main.yml]
