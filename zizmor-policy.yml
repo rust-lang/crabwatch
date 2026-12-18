@@ -796,6 +796,16 @@ repositories:
         ignore: [mirror_stable.yml, nightly.yml]
   rust-lang/miri-test-libstd:
     rules:
+      artipacked:
+        disable: false
+      excessive-permissions:
+        disable: false
+      template-injection:
+        disable: false
+      undocumented-permissions:
+        disable: false
+      unpinned-uses:
+        disable: false
       secrets-outside-env:
         ignore: [ci.yml]
   rust-lang/rust-repos:
