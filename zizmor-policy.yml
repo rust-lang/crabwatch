@@ -804,6 +804,8 @@ repositories:
         disable: false
       undocumented-permissions:
         disable: false
+      unpinned-uses:
+        disable: false
       secrets-outside-env:
         ignore: [ci.yml]
   rust-lang/rust-repos:
