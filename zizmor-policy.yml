@@ -800,6 +800,8 @@ repositories:
         disable: false
       excessive-permissions:
         disable: false
+      template-injection:
+        disable: false
       secrets-outside-env:
         ignore: [ci.yml]
   rust-lang/rust-repos:
