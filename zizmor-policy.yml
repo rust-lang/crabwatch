@@ -798,6 +798,8 @@ repositories:
     rules:
       artipacked:
         disable: false
+      excessive-permissions:
+        disable: false
       secrets-outside-env:
         ignore: [ci.yml]
   rust-lang/rust-repos:
