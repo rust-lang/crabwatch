@@ -47,6 +47,37 @@ repositories:
         disable: true
 ```
 
+### Actions lockfile
+
+If a repository has a [GitHub Actions lockfile](https://gh.io/actions-lockfile)
+(`.github/workflows/actions.lock`), Crabwatch runs
+[`gh actions-lock --verify`](https://github.com/github/gh-actions-lock) on the
+workflows listed in it.
+Unlisted workflows, such as new ones, aren't checked: to require every workflow
+to be locked, use GitHub's
+["Require lockfile" policy](https://docs.github.com/en/actions/how-tos/administer/enforce-workflow-lockfiles).
+Remote actions used by `./` local actions aren't checked either, but GitHub
+still fails the job if their lockfile entries are missing.
+
+The check fails if a listed workflow doesn't match the lockfile, or if the
+lockfile is invalid or lists no existing workflow.
+Upstream changes, such as a moved release tag, a force-push or a deleted action
+repository, can also fail it, even on pull requests that don't change workflows.
+Warnings, such as a `main` or `v4` ref that moved ahead, don't fail it.
+To fix a failure, follow the instructions in the log and review the lockfile
+diff.
+Unless the log says to run it without workflow paths, pass the affected
+workflow's path, so that unlisted workflows aren't rewritten or added to the
+lockfile.
+
+The check also fails for actions in other private repositories, because the
+workflow's read-only `github.token` can't read them.
+
+If it fails with `lockfile version … is newer than this binary supports`,
+Crabwatch's pinned gh-actions-lock must be updated: ask in
+[#t-infra](https://rust-lang.zulipchat.com/#narrow/stream/242791-t-infra)
+instead of following the log's upgrade hint.
+
 ## Design principles
 
 * Repositories should never experience CI failures due to new versions of crabwatch or zizmor.
