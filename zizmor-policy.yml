@@ -823,3 +823,15 @@ repositories:
       # forks.
       dangerous-triggers:
         ignore: [pull-request-management.yml]
+  rust-lang/infra-team:
+    rules:
+      artipacked:
+        disable: false
+      excessive-permissions:
+        disable: false
+      template-injection:
+        disable: false
+      undocumented-permissions:
+        disable: false
+      unpinned-uses:
+        disable: false
