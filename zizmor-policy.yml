@@ -816,13 +816,6 @@ repositories:
     rules:
       secrets-outside-env:
         ignore: [main.yml]
-  rust-lang/book:
-    rules:
-      # This is safe because the pull-request-management.yml action never checks out the pull
-      # request's code. There is no alternative because this action closes pull requests sent from
-      # forks.
-      dangerous-triggers:
-        ignore: [pull-request-management.yml]
   rust-lang/infra-team:
     rules:
       artipacked:
