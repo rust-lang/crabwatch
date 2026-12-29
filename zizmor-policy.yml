@@ -838,3 +838,5 @@ repositories:
         disable: false
       undocumented-permissions:
         disable: false
+      unpinned-uses:
+        disable: false
