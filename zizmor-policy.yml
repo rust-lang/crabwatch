@@ -828,3 +828,7 @@ repositories:
         disable: false
       unpinned-uses:
         disable: false
+  rust-lang/std-dev-guide:
+    rules:
+      artipacked:
+        disable: false
