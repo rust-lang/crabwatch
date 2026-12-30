@@ -67,4 +67,4 @@ jobs:
           fail-on-no-inputs: false
           persona: auditor
           # Pinned, so that ci.yml can use the same version.
-          version: 1.33.1
+          version: 1.34.0
