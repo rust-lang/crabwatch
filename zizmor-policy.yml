@@ -831,3 +831,9 @@ repositories:
         disable: false
       unpinned-uses:
         disable: false
+  rust-lang/simpleinfra:
+    rules:
+      unpinned-tools:
+        # TODO: Explicitly pin a `terraform_version` for
+        # `hashicorp/setup-terraform`.
+        ignore: [main.yml]
