@@ -74,6 +74,8 @@ default:
       disable: false
     use-trusted-publishing:
       disable: false
+    weak-keygen:
+      disable: false
 
     # Disabled
     anonymous-definition:
