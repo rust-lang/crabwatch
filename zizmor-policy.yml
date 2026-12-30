@@ -837,3 +837,7 @@ repositories:
         # TODO: Explicitly pin a `terraform_version` for
         # `hashicorp/setup-terraform`.
         ignore: [main.yml]
+  rust-lang/lang-research:
+    rules:
+      artipacked:
+        disable: false
