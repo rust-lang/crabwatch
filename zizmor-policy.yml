@@ -611,14 +611,6 @@ repositories:
         disable: false
       unpinned-uses:
         disable: false
-  rust-lang/rust-log-analyzer:
-    rules:
-      ref-version-mismatch:
-        # TODO: the `# master` comment on the simpleinfra action pin goes stale whenever master moves.
-        ignore: [main.yml]
-      stale-action-refs:
-        # TODO: the `# master` comment on the simpleinfra action pin goes stale whenever master moves.
-        ignore: [main.yml]
   rust-lang/jobserver-rs:
     rules:
       artipacked:
