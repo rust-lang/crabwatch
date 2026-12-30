@@ -843,3 +843,5 @@ repositories:
         disable: false
       excessive-permissions:
         disable: false
+      template-injection:
+        disable: false
