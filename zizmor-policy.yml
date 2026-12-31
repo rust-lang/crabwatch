@@ -779,6 +779,8 @@ repositories:
         ignore: [ci.yml]
   rust-lang/crater:
     rules:
+      artipacked:
+        disable: false
       secrets-outside-env:
         ignore: [ci.yml]
   rust-lang/docker-rust:
