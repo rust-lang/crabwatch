@@ -779,8 +779,16 @@ repositories:
         ignore: [ci.yml]
   rust-lang/crater:
     rules:
-      secrets-outside-env:
-        ignore: [ci.yml]
+      artipacked:
+        disable: false
+      excessive-permissions:
+        disable: false
+      template-injection:
+        disable: false
+      undocumented-permissions:
+        disable: false
+      unpinned-uses:
+        disable: false
   rust-lang/docker-rust:
     rules:
       secrets-outside-env:
@@ -838,6 +846,30 @@ repositories:
         # `hashicorp/setup-terraform`.
         ignore: [main.yml]
   rust-lang/lang-research:
+    rules:
+      artipacked:
+        disable: false
+      excessive-permissions:
+        disable: false
+      template-injection:
+        disable: false
+      undocumented-permissions:
+        disable: false
+      unpinned-uses:
+        disable: false
+  rust-lang/thanks:
+    rules:
+      artipacked:
+        disable: false
+      excessive-permissions:
+        disable: false
+      template-injection:
+        disable: false
+      undocumented-permissions:
+        disable: false
+      unpinned-uses:
+        disable: false
+  rust-lang/annotate-snippets-rs:
     rules:
       artipacked:
         disable: false
